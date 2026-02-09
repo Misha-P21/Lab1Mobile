@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="@dimen/padding_landscape">
+
+    <ImageView
+        android:layout_width="@dimen/avatar_size_landscape"
+        android:layout_height="@dimen/avatar_size_landscape"
+        android:src="@drawable/avatar"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/full_name" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="@dimen/padding_between_columns">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/full_name"
+            android:textSize="@dimen/text_name_landscape"
+            android:textColor="@color/text_name"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/margin_name_bottom_landscape" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title"
+            android:textSize="@dimen/text_regular_landscape"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="@dimen/margin_job_bottom_landscape" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/group"
+            android:textSize="@dimen/text_small_landscape"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="@dimen/margin_group_bottom_landscape" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/email"
+            android:textSize="@dimen/text_regular_landscape"
+            android:textColor="@color/text_name" />
+    </LinearLayout>
+</LinearLayout>
