@@ -1,21 +1,14 @@
-
+# IDE файлы (Самое важное для лабы!)
 .idea/
 *.iml
+*.iws
+*.ipr
 
-
+# Gradle и сборка
 .gradle/
-/build/
-/*/build/
+/local.properties
+**/build/
 
-
-local.properties
-
-
-/captures/
-.externalNativeBuild/
-.cxx/
-*.log
-
-
+# Прочее
 .DS_Store
-Thumbs.db
+/captures/
