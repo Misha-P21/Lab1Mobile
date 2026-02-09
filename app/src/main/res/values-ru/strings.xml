@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лаба 1</string>
+    <string name="full_name">Подрядчиков Михаил</string>
+    <string name="title">Студент</string>
+    <string name="group">Группа Б23-191-2</string>
+    <string name="email">podr.mischa@gmail.com</string>
+</resources>

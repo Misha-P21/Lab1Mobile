@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">lab1</string>
+    <string name="full_name">Podryadchikov Mikhail</string>
+    <string name="title">Student</string>
+    <string name="group">Group B23-191-2</string>
+    <string name="email">podr.mischa@gmail.com</string>
+</resources>
