@@ -1,0 +1,5 @@
+<resources>
+    <color name="background">#F0FDF4</color> <color name="card_background">#FFFFFF</color>
+    <color name="text_name">#1B5E20</color>
+    <color name="text_secondary">#757575</color>
+</resources>

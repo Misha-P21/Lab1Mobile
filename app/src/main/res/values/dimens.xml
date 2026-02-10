@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="zero_dp">0dp</dimen>
+    <dimen name="padding_standard">16dp</dimen>
+
+    <dimen name="avatar_size">150dp</dimen>
+    <dimen name="text_name_size">24sp</dimen>
+    <dimen name="text_regular_size">16sp</dimen>
+
+    <dimen name="padding_landscape">24dp</dimen>
+    <dimen name="avatar_size_landscape">120dp</dimen>
+    <dimen name="text_name_landscape">22sp</dimen>
+    <dimen name="text_regular_landscape">14sp</dimen>
+    <dimen name="text_small_landscape">12sp</dimen>
+    <dimen name="padding_between_columns">24dp</dimen>
+    <dimen name="margin_name_bottom_landscape">8dp</dimen>
+    <dimen name="margin_job_bottom_landscape">4dp</dimen>
+    <dimen name="margin_group_bottom_landscape">8dp</dimen>
+
+    <dimen name="padding_portrait_tablet">40dp</dimen>
+    <dimen name="avatar_size_tablet">250dp</dimen>
+    <dimen name="text_name_tablet">32sp</dimen>
+    <dimen name="text_small_tablet">18sp</dimen>
+    <dimen name="text_regular_tablet">20sp</dimen>
+    <dimen name="margin_name_top_tablet">24dp</dimen>
+    <dimen name="margin_job_top_tablet">12dp</dimen>
+    <dimen name="margin_group_top_tablet">12dp</dimen>
+    <dimen name="margin_phone_top_tablet">24dp</dimen>
+    <dimen name="margin_horizontal_tablet">32dp</dimen>
+    <dimen name="line_spacing_tablet">4dp</dimen>
+</resources>
